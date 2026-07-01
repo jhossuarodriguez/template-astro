@@ -1,0 +1,5 @@
+* text=auto eol=crlf
+
+# Shell scripts must keep LF, otherwise they fail to run on Linux CI / Git Bash
+*.sh text eol=lf
+.husky/* text eol=lf
